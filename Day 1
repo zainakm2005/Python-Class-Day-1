@@ -1,0 +1,5 @@
+games = input("language for developing the game : ")
+if games == "C++":
+    print("Zain: You are Right and learn it and Develop the game")
+else:
+    print("Zain: You are wrong and learn C++ to develop the game")
